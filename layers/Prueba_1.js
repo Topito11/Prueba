@@ -1,0 +1,1 @@
+var json_Prueba_1 = {"type":"FeatureCollection","name":"Prueba_1","crs":{"type":"name","properties":{"name":"urn:ogc:def:crs:OGC:1.3:CRS84"}},"features":[{"type":"Feature","properties":{"Video":"C:\\Users\\49186562\\Desktop\\Prueba.mp4"},"geometry":{"type":"Point","coordinates":[-56.153582479700489,-34.855383234466643]}}]}
